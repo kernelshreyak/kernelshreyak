@@ -1,10 +1,10 @@
-- 👋 Hello there, I’m **Shreyak Chakraborty**.
-- 💻 I'm interested in innovative, multi-stack software development, primarily working with JavaScript, Python, and Golang.
-- 🧠 My primary interests lie in **AI & Machine Learning**, particularly Generative AI, Deep Learning, NLP, Computer Vision, and their practical applications.
-- 🤖 I also actively explore **IoT, Embedded Systems, Robotics, and Simulation**, building experimental solutions for various use cases (see my [Robotics repository](https://github.com/kernelshreyak/robotics)).
-- 🏢 I work at **QSS Technosoft Inc.**, where I lead and develop AI solutions for global clients.
-- 🔬 I'm the founder of **[Forsidia](https://forsidia.in)**, a self-funded independent research and development initiative focused on AI, Robotics, Embedded Systems, and Simulation, alongside developing software products, games, interactive experiences, and sharing technical knowledge.
-- 🚀 Through Forsidia, I'm bridging research, engineering, and creative applications of technology, turning experimental ideas into practical products and open-source projects.
-- 🛠️ In my free time, I enjoy building [simulations](https://github.com/kernelshreyak/simulations), experimenting with [machine learning techniques](https://github.com/kernelshreyak/ai-ml-learning), and contributing to open-source projects.
+👋 Hello there, I’m **Shreyak Chakraborty**.
+
+- 🧠 My primary interests lie in **Artificial Intelligence and Machine Learning**, exploring intelligent systems, Deep Learning, Generative AI, Computer Vision, and emerging AI paradigms.
+- 🏥 I'm particularly focused on **AI in Healthcare and Medical Imaging**, exploring medical image computing, image processing, visualization, and intelligent clinical software solutions.
+- 🏢 I work at **QSS Technosoft Inc.**, where I lead and develop AI-powered healthcare and medical imaging software solutions for global clients.
+- 🔬 I'm the founder of **[Forsidia](https://forsidia.in)**, a self-funded independent research and development initiative exploring AI, scientific computing, simulation, and experimental technologies, with interests spanning healthcare, robotics, and embedded systems.
+- 🚀 Through Forsidia, I'm bridging research, engineering, and creative applications of technology, turning experimental ideas into practical products, open-source projects, and interactive experiences.
+- 🛠️ In my free time, I enjoy exploring computational models, building [simulations](https://github.com/kernelshreyak/simulations), experimenting with [machine learning techniques](https://github.com/kernelshreyak/ai-ml-learning), and contributing to open-source projects.
 
 🌐 **Forsidia:** [Website](https://forsidia.in) | [YouTube](https://www.youtube.com/@forsidia) | [Instagram](https://www.instagram.com/forsidia/)
